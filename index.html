@@ -1,0 +1,1080 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESPERE! Oferta Exclusiva - Truque das Coreanas</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0f0f0f;
+      color: #f5f5f5;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* ===== BARRA DE URGÊNCIA TOPO ===== */
+    .urgency-bar {
+      background: linear-gradient(90deg, #16a34a, #15803d);
+      padding: 6px 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 20px rgba(22, 163, 74, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .urgency-bar p {
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .urgency-bar .timer {
+      font-size: 18px;
+      font-weight: 900;
+      color: #fff;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      text-align: center;
+      padding: 50px 0 30px;
+    }
+
+    .hero .badge {
+      display: inline-block;
+      background: rgba(219, 39, 119, 0.15);
+      border: 1px solid #db2777;
+      color: #f472b6;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 6px 18px;
+      border-radius: 50px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(28px, 6vw, 42px);
+      font-weight: 900;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    .hero h1 span {
+      color: #f472b6;
+    }
+
+    .hero .sub {
+      font-size: 18px;
+      color: #d4d4d4;
+      max-width: 520px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .hero .sub strong {
+      color: #f9a8d4;
+    }
+
+    /* ===== DIVISOR ===== */
+    .divider {
+      width: 60px;
+      height: 3px;
+      background: linear-gradient(90deg, #db2777, #f472b6);
+      margin: 40px auto;
+      border-radius: 4px;
+    }
+
+    /* ===== SEÇÃO BENEFÍCIOS ===== */
+    .benefits {
+      padding: 20px 0 40px;
+    }
+
+    .benefits h2 {
+      text-align: center;
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 28px;
+      color: #fff;
+    }
+
+    .benefit-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .benefit-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 16px 20px;
+    }
+
+    .benefit-item .icon {
+      flex-shrink: 0;
+      width: 42px;
+      height: 42px;
+      background: rgba(219, 39, 119, 0.12);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+
+    .benefit-item p {
+      font-size: 15px;
+      color: #e5e5e5;
+    }
+
+    .benefit-item p strong {
+      color: #fff;
+    }
+
+    /* ===== OBJEÇÕES ===== */
+    .objections {
+      padding: 40px 0;
+    }
+
+    .objections h2 {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: #fff;
+    }
+
+    .objections .intro {
+      text-align: center;
+      color: #a3a3a3;
+      font-size: 15px;
+      margin-bottom: 30px;
+    }
+
+    .objection-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    .objection-card .question {
+      font-size: 16px;
+      font-weight: 700;
+      color: #f472b6;
+      margin-bottom: 10px;
+    }
+
+    .objection-card .answer {
+      font-size: 15px;
+      color: #d4d4d4;
+      line-height: 1.7;
+    }
+
+    /* ===== PRODUTO ===== */
+    .product {
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .product-box {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      padding: 40px 30px;
+    }
+
+    .product-box .label {
+      font-size: 13px;
+      font-weight: 700;
+      color: #f9a8d4;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .product-box h2 {
+      font-size: clamp(26px, 5vw, 36px);
+      font-weight: 900;
+      color: #fff;
+      margin-bottom: 20px;
+    }
+
+    .product-box .description {
+      font-size: 16px;
+      color: #d4d4d4;
+      max-width: 480px;
+      margin: 0 auto 28px;
+      line-height: 1.7;
+    }
+
+    .product-features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 30px;
+      text-align: left;
+    }
+
+    .product-feature {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: #e5e5e5;
+    }
+
+    .product-feature .check {
+      color: #f472b6;
+      font-weight: 700;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    /* ===== OFERTA ===== */
+    .offer {
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .offer-box {
+      background: linear-gradient(145deg, #1a0510, #1f0815);
+      border: 2px solid #db2777;
+      border-radius: 20px;
+      padding: 40px 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .offer-box::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(219, 39, 119, 0.08) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .offer-badge {
+      display: inline-block;
+      background: #db2777;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 8px 20px;
+      border-radius: 50px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 24px;
+      position: relative;
+    }
+
+    .offer h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #f5f5f5;
+      margin-bottom: 24px;
+    }
+
+    .price-container {
+      margin-bottom: 10px;
+    }
+
+    .price-old {
+      font-size: 22px;
+      color: #737373;
+      text-decoration: line-through;
+      margin-bottom: 4px;
+    }
+
+    .price-new {
+      font-size: 52px;
+      font-weight: 900;
+      color: #f472b6;
+    }
+
+    .price-new small {
+      font-size: 24px;
+      font-weight: 700;
+    }
+
+    .price-info {
+      font-size: 14px;
+      color: #a3a3a3;
+      margin-bottom: 30px;
+    }
+
+    /* ===== CTA ===== */
+    .cta-button {
+      display: inline-block;
+      width: 100%;
+      max-width: 460px;
+      background: linear-gradient(135deg, #db2777, #be185d);
+      color: #fff;
+      font-size: 18px;
+      font-weight: 800;
+      padding: 20px 32px;
+      border: none;
+      border-radius: 14px;
+      cursor: pointer;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 30px rgba(219, 39, 119, 0.4);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(219, 39, 119, 0.5);
+    }
+
+    .cta-button::after {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -100%;
+      width: 60%;
+      height: 200%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+      transform: skewX(-20deg);
+      animation: shimmer 3s infinite;
+    }
+
+    @keyframes shimmer {
+      0% { left: -100%; }
+      100% { left: 200%; }
+    }
+
+    .cta-button .main-text {
+      display: block;
+      font-size: 18px;
+    }
+
+    .cta-button .sub-text {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0.85;
+      margin-top: 4px;
+      text-transform: none;
+    }
+
+    .cta-secure {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 14px;
+      font-size: 13px;
+      color: #737373;
+    }
+
+    /* ===== DEPOIMENTOS ===== */
+    .testimonials {
+      padding: 40px 0;
+    }
+
+    .testimonials h2 {
+      text-align: center;
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 28px;
+      color: #fff;
+    }
+
+    .testimonial-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 14px;
+    }
+
+    .testimonial-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .testimonial-avatar {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #db2777;
+      flex-shrink: 0;
+    }
+
+    .testimonial-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .testimonial-meta {
+      font-size: 12px;
+      color: #737373;
+    }
+
+    .testimonial-stars {
+      color: #f9a8d4;
+      font-size: 14px;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .testimonial-text {
+      font-size: 15px;
+      color: #d4d4d4;
+      line-height: 1.6;
+      font-style: italic;
+    }
+
+    /* ===== GARANTIA ===== */
+    .guarantee {
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .guarantee-box {
+      background: rgba(219, 39, 119, 0.05);
+      border: 1px solid rgba(219, 39, 119, 0.15);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+
+    .guarantee-icon {
+      font-size: 48px;
+      margin-bottom: 16px;
+    }
+
+    .guarantee h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #f472b6;
+      margin-bottom: 12px;
+    }
+
+    .guarantee p {
+      font-size: 15px;
+      color: #d4d4d4;
+      max-width: 460px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    /* ===== CTA FINAL ===== */
+    .final-cta {
+      padding: 40px 0 20px;
+      text-align: center;
+    }
+
+    .final-cta h2 {
+      font-size: 24px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .final-cta p {
+      font-size: 15px;
+      color: #a3a3a3;
+      margin-bottom: 24px;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      text-align: center;
+      padding: 40px 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+      margin-top: 40px;
+    }
+
+    .footer p {
+      font-size: 12px;
+      color: #525252;
+      line-height: 1.8;
+    }
+
+    /* ===== PULSE ANIMATION ===== */
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.02); }
+    }
+
+    .pulse {
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    /* ===== FADE IN ===== */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      .container {
+        padding: 0 16px;
+      }
+
+      .urgency-bar {
+        flex-direction: column;
+        gap: 2px;
+        padding: 6px 12px;
+      }
+
+      .urgency-bar p {
+        font-size: 11px;
+        letter-spacing: 0.3px;
+      }
+
+      .urgency-bar .timer {
+        font-size: 20px;
+      }
+
+      .hero {
+        padding: 32px 0 20px;
+      }
+
+      .hero h1 {
+        font-size: 26px;
+        padding: 0 8px;
+      }
+
+      .hero .sub {
+        font-size: 16px;
+        padding: 0 4px;
+      }
+
+      .hero .badge {
+        font-size: 12px;
+        padding: 5px 14px;
+        margin-bottom: 18px;
+      }
+
+      .divider {
+        margin: 28px auto;
+      }
+
+      .benefits {
+        padding: 16px 0 28px;
+      }
+
+      .benefits h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+      }
+
+      .benefit-item {
+        padding: 14px 16px;
+        gap: 12px;
+      }
+
+      .benefit-item .icon {
+        width: 38px;
+        height: 38px;
+        font-size: 18px;
+      }
+
+      .benefit-item p {
+        font-size: 14px;
+      }
+
+      .objections {
+        padding: 28px 0;
+      }
+
+      .objections h2 {
+        font-size: 21px;
+      }
+
+      .objection-card {
+        padding: 20px 18px;
+        margin-bottom: 12px;
+      }
+
+      .objection-card .question {
+        font-size: 15px;
+      }
+
+      .objection-card .answer {
+        font-size: 14px;
+      }
+
+      .product {
+        padding: 28px 0;
+      }
+
+      .product-box {
+        padding: 28px 20px;
+      }
+
+      .product-box h2 {
+        font-size: 24px;
+      }
+
+      .product-box .description {
+        font-size: 15px;
+      }
+
+      .product-features {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .product-feature {
+        font-size: 14px;
+      }
+
+      .offer {
+        padding: 28px 0;
+      }
+
+      .offer-box {
+        padding: 28px 18px;
+      }
+
+      .offer h2 {
+        font-size: 18px;
+      }
+
+      .price-old {
+        font-size: 18px;
+      }
+
+      .price-new {
+        font-size: 44px;
+      }
+
+      .price-new small {
+        font-size: 20px;
+      }
+
+      .cta-button {
+        padding: 18px 24px;
+        border-radius: 12px;
+      }
+
+      .cta-button .main-text {
+        font-size: 15px;
+      }
+
+      .cta-button .sub-text {
+        font-size: 12px;
+      }
+
+      .testimonials {
+        padding: 28px 0;
+      }
+
+      .testimonials h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+      }
+
+      .testimonial-card {
+        padding: 20px 18px;
+      }
+
+      .testimonial-avatar {
+        width: 42px;
+        height: 42px;
+      }
+
+      .testimonial-name {
+        font-size: 14px;
+      }
+
+      .testimonial-text {
+        font-size: 14px;
+      }
+
+      .guarantee {
+        padding: 28px 0;
+      }
+
+      .guarantee-box {
+        padding: 24px 20px;
+      }
+
+      .guarantee-icon {
+        font-size: 40px;
+      }
+
+      .guarantee h3 {
+        font-size: 18px;
+      }
+
+      .guarantee p {
+        font-size: 14px;
+      }
+
+      .final-cta {
+        padding: 28px 0 16px;
+      }
+
+      .final-cta h2 {
+        font-size: 20px;
+      }
+
+      .final-cta p {
+        font-size: 14px;
+      }
+
+      .footer {
+        padding: 28px 16px;
+        margin-top: 28px;
+      }
+
+      .footer p {
+        font-size: 11px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- BARRA DE URGÊNCIA -->
+  <div class="urgency-bar">
+      <p>⚠️ ESPERE! Temos uma oferta especial para você</p>
+      <span class="timer" id="countdown">20:00</span>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <div class="badge">Última chance</div>
+      <h1>Você ia embora <span>sem descobrir isso?</span></h1>
+      <p class="sub">
+        O segredo coreano que está <strong>substituindo o botox caro</strong> e devolvendo a juventude da pele. Sem agulhas, sem clínicas, sem gastar uma fortuna.
+      </p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- BENEFÍCIOS -->
+  <section class="benefits fade-in">
+    <div class="container">
+      <h2>O que você está prestes a perder:</h2>
+      <div class="benefit-list">
+        <div class="benefit-item">
+          <div class="icon">✨</div>
+          <p><strong>Botox natural</strong> com resultados visíveis sem nenhuma agulha tocando seu rosto</p>
+        </div>
+        <div class="benefit-item">
+          <div class="icon">🏠</div>
+          <p><strong>Faça em casa</strong> sem precisar marcar consulta ou sair de casa</p>
+        </div>
+        <div class="benefit-item">
+          <div class="icon">💰</div>
+          <p><strong>Sem gastar fortunas</strong> esqueça procedimentos de R$ 2.000, R$ 3.000</p>
+        </div>
+        <div class="benefit-item">
+          <div class="icon">⚡</div>
+          <p><strong>Resultados rápidos</strong> pele mais firme e jovem em poucos dias</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- OBJEÇÕES -->
+  <section class="objections fade-in">
+    <div class="container">
+      <h2>Talvez você esteja pensando…</h2>
+      <p class="intro">Vamos ser sinceras aqui:</p>
+
+      <div class="objection-card">
+        <p class="question">"Não tenho dinheiro agora…"</p>
+        <p class="answer">
+          Estamos falando de <strong>R$ 14,90</strong>. Menos que um lanche no iFood. Menos que aquele café que você compra toda semana. Agora pense: quanto você já gastou em cremes que não funcionaram? Essa é a oportunidade de investir centavos no que realmente funciona.
+        </p>
+      </div>
+
+      <div class="objection-card">
+        <p class="question">"Será que funciona mesmo?"</p>
+        <p class="answer">
+          Mulheres coreanas são reconhecidas mundialmente pela pele impecável. Esse método é baseado em técnicas reais usadas por elas diariamente. Além disso, você tem <strong>7 dias de garantia</strong>. Se não gostar, devolvemos seu dinheiro. Risco zero.
+        </p>
+      </div>
+
+      <div class="objection-card">
+        <p class="question">"Tenho medo de tentar algo novo…"</p>
+        <p class="answer">
+          É 100% natural. Sem agulhas, sem químicas agressivas, sem efeitos colaterais. O método é simples e gentil com a sua pele. O único "risco" é você se arrepender de não ter começado antes.
+        </p>
+      </div>
+
+      <div class="objection-card">
+        <p class="question">"Já tentei de tudo e nada funcionou…"</p>
+        <p class="answer">
+          Você tentou cremes caros, receitas da internet e talvez até procedimentos. Mas já tentou o que as coreanas fazem todos os dias? Esse é um método diferente de tudo que você já viu. E os resultados falam por si.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PRODUTO -->
+  <section class="product fade-in">
+    <div class="container">
+      <div class="product-box">
+        <p class="label">Método Exclusivo</p>
+        <h2>TRUQUE DAS COREANAS</h2>
+        <p class="description">
+          Um método natural e acessível, inspirado nas rotinas de beleza coreanas, que rejuvenesce sua pele sem agulhas, sem clínicas e sem gastar fortunas.
+        </p>
+        <div class="product-features">
+          <div class="product-feature">
+            <span class="check">✓</span> Método 100% natural
+          </div>
+          <div class="product-feature">
+            <span class="check">✓</span> Inspirado na K-Beauty
+          </div>
+          <div class="product-feature">
+            <span class="check">✓</span> Sem agulhas ou cirurgias
+          </div>
+          <div class="product-feature">
+            <span class="check">✓</span> Faça no conforto de casa
+          </div>
+          <div class="product-feature">
+            <span class="check">✓</span> Resultados em poucos dias
+          </div>
+          <div class="product-feature">
+            <span class="check">✓</span> Acesso imediato e vitalício
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section class="offer fade-in">
+    <div class="container">
+      <div class="offer-box">
+        <div class="offer-badge">🔥 50% de desconto</div>
+        <h2>Esse é um presente especial preparado só para você</h2>
+        <div class="price-container">
+          <p class="price-old">De R$ 27,90</p>
+          <p class="price-new"><small>R$</small> 14<small>,90</small></p>
+        </div>
+        <p class="price-info">Pagamento único com acesso imediato e vitalício</p>
+        <a href="https://pay.cakto.com.br/3b6kbox" class="cta-button pulse">
+          <span class="main-text">SIM, QUERO MEU BOTOX NATURAL POR R$14,90</span>
+          <span class="sub-text">Acesso imediato após a confirmação do pagamento</span>
+        </a>
+        <p class="cta-secure">🔒 Compra 100% segura. Dados protegidos</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- DEPOIMENTOS -->
+  <section class="testimonials fade-in">
+    <div class="container">
+      <h2>Veja o que elas estão dizendo:</h2>
+
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <img class="testimonial-avatar" src="https://i.pravatar.cc/96?img=1" alt="Carla M.">
+          <div>
+            <p class="testimonial-name">Carla M.</p>
+            <p class="testimonial-meta">São Paulo, SP</p>
+          </div>
+        </div>
+        <p class="testimonial-stars">★★★★★</p>
+        <p class="testimonial-text">
+          "Gente, eu não acreditava que algo tão simples podia fazer tanta diferença. Minha pele está mais firme e as linhas ao redor dos olhos diminuíram muito. Meu marido perguntou o que eu estava fazendo!"
+        </p>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <img class="testimonial-avatar" src="https://i.pravatar.cc/96?img=5" alt="Renata S.">
+          <div>
+            <p class="testimonial-name">Renata S.</p>
+            <p class="testimonial-meta">Belo Horizonte, MG</p>
+          </div>
+        </div>
+        <p class="testimonial-stars">★★★★★</p>
+        <p class="testimonial-text">
+          "Já gastei mais de R$ 5.000 em cremes e procedimentos. Esse método por R$ 14,90 me deu resultados melhores do que tudo que já fiz. Estou chocada."
+        </p>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <img class="testimonial-avatar" src="https://i.pravatar.cc/96?img=9" alt="Fernanda L.">
+          <div>
+            <p class="testimonial-name">Fernanda L.</p>
+            <p class="testimonial-meta">Curitiba, PR</p>
+          </div>
+        </div>
+        <p class="testimonial-stars">★★★★★</p>
+        <p class="testimonial-text">
+          "Tenho 52 anos e as pessoas estão achando que fiz botox. Eu só rio e guardo meu segredinho. Esse truque é ouro!"
+        </p>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="testimonial-header">
+          <img class="testimonial-avatar" src="https://i.pravatar.cc/96?img=16" alt="Ana Paula D.">
+          <div>
+            <p class="testimonial-name">Ana Paula D.</p>
+            <p class="testimonial-meta">Rio de Janeiro, RJ</p>
+          </div>
+        </div>
+        <p class="testimonial-stars">★★★★★</p>
+        <p class="testimonial-text">
+          "Em 5 dias minha pele já estava diferente. É tão simples que eu me perguntei por que ninguém me ensinou isso antes. Super recomendo."
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- GARANTIA -->
+  <section class="guarantee fade-in">
+    <div class="container">
+      <div class="guarantee-box">
+        <div class="guarantee-icon">🛡️</div>
+        <h3>Garantia incondicional de 7 dias</h3>
+        <p>
+          Se por qualquer motivo você não ficar satisfeita, basta nos enviar uma mensagem em até 7 dias e devolvemos <strong>100% do seu dinheiro</strong>. Sem perguntas, sem burocracia. O risco é todo nosso.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="final-cta fade-in">
+    <div class="container">
+      <h2>Essa página pode não aparecer novamente.</h2>
+      <p>Essa é sua única chance de garantir o desconto de 50%.</p>
+      <a href="https://pay.cakto.com.br/3b6kbox" class="cta-button pulse">
+        <span class="main-text">QUERO GARANTIR MEU DESCONTO AGORA</span>
+        <span class="sub-text">Por apenas R$ 14,90. Oferta por tempo limitado</span>
+      </a>
+      <p class="cta-secure">🔒 Compra 100% segura. Dados protegidos</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>
+        Truque das Coreanas. Todos os direitos reservados.<br>
+        Este produto é vendido pela plataforma de pagamentos e possui garantia de 7 dias.<br>
+        Resultados podem variar de pessoa para pessoa.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    // ===== CONTADOR REGRESSIVO =====
+    (function () {
+      const TIMER_KEY = 'truque_exit_timer_end';
+      const DURATION = 20 * 60 * 1000; // 20 minutos
+
+      let endTime = localStorage.getItem(TIMER_KEY);
+
+      if (!endTime || Number(endTime) <= Date.now()) {
+        endTime = Date.now() + DURATION;
+        localStorage.setItem(TIMER_KEY, endTime);
+      } else {
+        endTime = Number(endTime);
+      }
+
+      const countdownEl = document.getElementById('countdown');
+
+      function update() {
+        const remaining = endTime - Date.now();
+
+        if (remaining <= 0) {
+          countdownEl.textContent = '00:00';
+          countdownEl.style.color = '#ef4444';
+          return;
+        }
+
+        const minutes = Math.floor(remaining / 60000);
+        const seconds = Math.floor((remaining % 60000) / 1000);
+        countdownEl.textContent =
+          String(minutes).padStart(2, '0') + ':' + String(seconds).padStart(2, '0');
+
+        requestAnimationFrame(update);
+      }
+
+      update();
+    })();
+
+    // ===== FADE-IN AO SCROLL =====
+    (function () {
+      const observer = new IntersectionObserver(
+        function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+            }
+          });
+        },
+        { threshold: 0.15 }
+      );
+
+      document.querySelectorAll('.fade-in').forEach(function (el) {
+        observer.observe(el);
+      });
+    })();
+  </script>
+
+</body>
+</html>
